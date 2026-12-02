@@ -96,18 +96,20 @@ No time for 474 repos? Start with these 4, one per role. Add the rest when you f
 
 ## Contents
 
-- [Voice and audio](#voice-and-audio) · 88<br><sub>[Text to speech and voice cloning](#text-to-speech-and-voice-cloning) · [Speech to text](#speech-to-text) · [Dictation and transcription apps](#dictation-and-transcription-apps) · [Music, podcasts and audio](#music-podcasts-and-audio)</sub>
-- [Video](#video) · 106<br><sub>[Video generation models and tools](#video-generation-models-and-tools) · [Agentic video editing](#agentic-video-editing) · [Shorts, clips and channels](#shorts-clips-and-channels) · [Dubbing and subtitles](#dubbing-and-subtitles) · [Avatars and lip sync](#avatars-and-lip-sync) · [Watch and summarize video](#watch-and-summarize-video)</sub>
-- [Motion as code](#motion-as-code) · 42<br><sub>[Video-as-code frameworks](#video-as-code-frameworks) · [Motion graphics skills](#motion-graphics-skills)</sub>
-- [Images](#images) · 91<br><sub>[Diffusion apps and UIs](#diffusion-apps-and-uis) · [ComfyUI ecosystem](#comfyui-ecosystem) · [Image models and training](#image-models-and-training) · [Upscaling, cleanup and editing](#upscaling-cleanup-and-editing) · [Image generation skills and prompts](#image-generation-skills-and-prompts)</sub>
-- [3D and AI CAD](#3d-and-ai-cad) · 44<br><sub>[Text and image to 3D](#text-and-image-to-3d) · [Rigging and character motion](#rigging-and-character-motion) · [AI for CAD and making](#ai-for-cad-and-making)</sub>
-- [Design and UI](#design-and-ui) · 65<br><sub>[Design taste skills](#design-taste-skills) · [AI design tools and canvases](#ai-design-tools-and-canvases) · [Diagrams and illustrations](#diagrams-and-illustrations) · [DESIGN.md and references](#designmd-and-references)</sub>
-- [Slides, documents and artifacts](#slides-documents-and-artifacts) · 22<br><sub>[Slides and decks](#slides-and-decks) · [Documents and HTML artifacts](#documents-and-html-artifacts)</sub>
-- [Writing](#writing) · 16<br><sub>[Humanizers and style](#humanizers-and-style) · [Books, fiction and scripts](#books-fiction-and-scripts)</sub>
+- [Voice and audio](#voice-and-audio) · 88 · AI OS 4/5<br><sub>[Text to speech and voice cloning](#text-to-speech-and-voice-cloning) · [Speech to text](#speech-to-text) · [Dictation and transcription apps](#dictation-and-transcription-apps) · [Music, podcasts and audio](#music-podcasts-and-audio)</sub>
+- [Video](#video) · 106 · AI OS 3/5<br><sub>[Video generation models and tools](#video-generation-models-and-tools) · [Agentic video editing](#agentic-video-editing) · [Shorts, clips and channels](#shorts-clips-and-channels) · [Dubbing and subtitles](#dubbing-and-subtitles) · [Avatars and lip sync](#avatars-and-lip-sync) · [Watch and summarize video](#watch-and-summarize-video)</sub>
+- [Motion as code](#motion-as-code) · 42 · AI OS 4/5<br><sub>[Video-as-code frameworks](#video-as-code-frameworks) · [Motion graphics skills](#motion-graphics-skills)</sub>
+- [Images](#images) · 91 · AI OS 3/5<br><sub>[Diffusion apps and UIs](#diffusion-apps-and-uis) · [ComfyUI ecosystem](#comfyui-ecosystem) · [Image models and training](#image-models-and-training) · [Upscaling, cleanup and editing](#upscaling-cleanup-and-editing) · [Image generation skills and prompts](#image-generation-skills-and-prompts)</sub>
+- [3D and AI CAD](#3d-and-ai-cad) · 44 · AI OS 1/5<br><sub>[Text and image to 3D](#text-and-image-to-3d) · [Rigging and character motion](#rigging-and-character-motion) · [AI for CAD and making](#ai-for-cad-and-making)</sub>
+- [Design and UI](#design-and-ui) · 65 · AI OS 4/5<br><sub>[Design taste skills](#design-taste-skills) · [AI design tools and canvases](#ai-design-tools-and-canvases) · [Diagrams and illustrations](#diagrams-and-illustrations) · [DESIGN.md and references](#designmd-and-references)</sub>
+- [Slides, documents and artifacts](#slides-documents-and-artifacts) · 22 · AI OS 3/5<br><sub>[Slides and decks](#slides-and-decks) · [Documents and HTML artifacts](#documents-and-html-artifacts)</sub>
+- [Writing](#writing) · 16 · AI OS 3/5<br><sub>[Humanizers and style](#humanizers-and-style) · [Books, fiction and scripts](#books-fiction-and-scripts)</sub>
 
 ## Voice and audio
 
 Clone, generate and transcribe voices.
+
+**AI OS Rating 4/5 · Strong.** Voice clone and transcription feed videos and voice notes.
 
 ### Text to speech and voice cloning
 
@@ -214,6 +216,8 @@ Clone, generate and transcribe voices.
 ## Video
 
 From script to finished cut.
+
+**AI OS Rating 3/5 · Useful.** Weekly videos from the upgrade log.
 
 ### Video generation models and tools
 
@@ -345,6 +349,8 @@ From script to finished cut.
 
 Video you can diff: HTML, React and Python become film.
 
+**AI OS Rating 4/5 · Strong.** Motion as code is how Wellux draws its scenes.
+
 ### Video-as-code frameworks
 
 - **[hyperframes](https://github.com/heygen-com/hyperframes)** `★ 85k` · **Top pick.** HTML-to-video framework built for agents: write HTML, render video.
@@ -398,6 +404,8 @@ Video you can diff: HTML, React and Python become film.
 ## Images
 
 Generate, edit and upscale.
+
+**AI OS Rating 3/5 · Useful.** Thumbnails and visuals.
 
 ### Diffusion apps and UIs
 
@@ -511,6 +519,8 @@ Generate, edit and upscale.
 
 From prompt to model, rig and printable part.
 
+**AI OS Rating 1/5 · Elsewhere.** Outside the AI OS core.
+
 ### Text and image to 3D
 
 - **[img2threejs](https://github.com/img2threejs/img2threejs)** `★ 21.4k` · **Top pick.** Rebuilds the object in a reference image as a procedural, animation-ready Three.js model.
@@ -569,6 +579,8 @@ From prompt to model, rig and printable part.
 ## Design and UI
 
 Interfaces with taste.
+
+**AI OS Rating 4/5 · Strong.** Interfaces with taste for cockpit and sites.
 
 ### Design taste skills
 
@@ -653,6 +665,8 @@ Interfaces with taste.
 
 Decks, docs and pages an agent can ship.
 
+**AI OS Rating 3/5 · Useful.** Decks and docs an agent can ship.
+
 ### Slides and decks
 
 - **[ppt-master](https://github.com/hugohe3/ppt-master)** `★ 77.4k` · **Top pick.** Generate slide decks with AI.
@@ -686,6 +700,8 @@ Decks, docs and pages an agent can ship.
 ## Writing
 
 Words that sound like you.
+
+**AI OS Rating 3/5 · Useful.** Words that sound like the user.
 
 ### Humanizers and style
 
@@ -735,6 +751,7 @@ Every list comes from the same 7,226 starred repos, sorted by the job they do. E
 2. Public on GitHub and mostly open source; check each license before you build on it.
 3. One home per repo: the job it does best decides the section.
 4. Inside a section: top picks first, then by stars.
+5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
 Star counts as of 2026-11-16. 9 archived repos are left out.
 
