@@ -3,7 +3,7 @@
   <img alt="Awesome AI Creator Stack: Open-source AI tools and agent skills for creators: voice, video, motion, images, 3D, design, slides and writing." src=".github/assets/header-hell.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="476 repos" src="https://img.shields.io/badge/repos-476-1B8DBE?style=flat-square"> <img alt="8 categories" src="https://img.shields.io/badge/categories-8-1B8DBE?style=flat-square"> <img alt="5.4M stars combined" src="https://img.shields.io/badge/stars_combined-5.4M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-28" src="https://img.shields.io/badge/updated-2026--12--28-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
+<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="476 repos" src="https://img.shields.io/badge/repos-476-1B8DBE?style=flat-square"> <img alt="8 categories" src="https://img.shields.io/badge/categories-8-1B8DBE?style=flat-square"> <img alt="5.4M stars combined" src="https://img.shields.io/badge/stars_combined-5.4M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-29" src="https://img.shields.io/badge/updated-2026--12--29-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
 
 <h3 align="center">A full studio for voice, video and design, much of it on your own machine.</h3>
 
@@ -37,10 +37,10 @@ No time for 476 repos? Start with these 4, one per role. Add the rest when you f
 
 | Role | Pick | Why |
 |:--|:--|:--|
-| **Ears** | [openai/whisper](https://github.com/openai/whisper) `★ 116.4k` | Turns speech in your recordings into text you can search, cut and caption |
-| **Pictures** | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) `★ 153.5k` | Builds image and video pipelines node by node |
-| **Video** | [hyperframes](https://github.com/heygen-com/hyperframes) `★ 115.1k` | Lets agents write HTML and render it as finished video |
-| **Taste** | [impeccable](https://github.com/pbakaus/impeccable) `★ 131.8k` | Gives your coding agent a design vocabulary and catches AI slop |
+| **Ears** | [openai/whisper](https://github.com/openai/whisper) `★ 116.7k` | Turns speech in your recordings into text you can search, cut and caption |
+| **Pictures** | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) `★ 153.7k` | Builds image and video pipelines node by node |
+| **Video** | [hyperframes](https://github.com/heygen-com/hyperframes) `★ 115.8k` | Lets agents write HTML and render it as finished video |
+| **Taste** | [impeccable](https://github.com/pbakaus/impeccable) `★ 132.3k` | Gives your coding agent a design vocabulary and catches AI slop |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/map-dunkel.svg">
@@ -66,14 +66,14 @@ Clone, generate and transcribe voices.
 
 ### Text to speech and voice cloning
 
-- **[kokoro](https://github.com/hexgrad/kokoro)** `★ 11.1k` · **Top pick.** Python inference library for Kokoro-82M, an open-weight text-to-speech model with 82M parameters.
-- **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** `★ 136.6k` · Fully local voice studio: cloning, design and speech without the cloud.
-- **[GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS)** `★ 65.5k` · Few-shot voice cloning and TTS.
-- **[voicebox](https://github.com/jamiepine/voicebox)** `★ 63.9k` · Local voice studio for cloning and editing.
+- **[kokoro](https://github.com/hexgrad/kokoro)** `★ 11.2k` · **Top pick.** Python inference library for Kokoro-82M, an open-weight text-to-speech model with 82M parameters.
+- **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** `★ 137.3k` · Fully local voice studio: cloning, design and speech without the cloud.
+- **[GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS)** `★ 65.6k` · Few-shot voice cloning and TTS.
+- **[voicebox](https://github.com/jamiepine/voicebox)** `★ 64k` · Local voice studio for cloning and editing.
 - **[Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning)** `★ 60.3k` · Clones a voice from a five-second sample and generates speech in real time.
 - **[VibeVoice](https://github.com/microsoft/VibeVoice)** `★ 58k` · Microsoft's open voice models for long-form speech recognition and real-time text-to-speech.
 - **[TTS](https://github.com/coqui-ai/TTS)** `★ 46.4k` · Deep-learning text-to-speech toolkit.
-- **[VoxCPM](https://github.com/OpenBMB/VoxCPM)** `★ 44.9k` · Tokenizer-free multilingual TTS with voice design and voice cloning.
+- **[VoxCPM](https://github.com/OpenBMB/VoxCPM)** `★ 45.6k` · Tokenizer-free multilingual TTS with voice design and voice cloning.
 - **[OpenVoice](https://github.com/myshell-ai/OpenVoice)** `★ 38.5k` · Instant voice cloning with tone control.
 - **[index-tts](https://github.com/index-tts/index-tts)** `★ 25.7k` · Controllable, expressive zero-shot TTS.
 - **[CosyVoice](https://github.com/QwenAudio/CosyVoice)** `★ 25k` · Multi-lingual voice generation model with inference, training and deployment tooling.
@@ -104,12 +104,12 @@ Clone, generate and transcribe voices.
 
 ### Speech to text
 
-- **[openai/whisper](https://github.com/openai/whisper)** `★ 116.4k` · **Top pick.** Robust speech recognition.
-- **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** `★ 56.5k` · Fast local speech-to-text.
+- **[openai/whisper](https://github.com/openai/whisper)** `★ 116.7k` · **Top pick.** Robust speech recognition.
+- **[whisper.cpp](https://github.com/ggml-org/whisper.cpp)** `★ 56.6k` · Fast local speech-to-text.
 - **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** `★ 27.9k` · Whisper, up to four times faster.
-- **[whisperX](https://github.com/m-bain/whisperX)** `★ 27.2k` · Word-level timestamps and speaker diarisation.
+- **[whisperX](https://github.com/m-bain/whisperX)** `★ 27.3k` · Word-level timestamps and speaker diarisation.
 - **[FunASR](https://github.com/modelscope/FunASR)** `★ 21.5k` · Speech recognition toolkit for ASR training, streaming inference, VAD and speaker diarization.
-- **[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** `★ 16.9k` · Runs speech recognition, TTS, diarization and VAD offline via onnxruntime.
+- **[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** `★ 17k` · Runs speech recognition, TTS, diarization and VAD offline via onnxruntime.
 - **[insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper)** `★ 13.1k` · Fast Whisper-based speech-to-text transcription.
 - **[moonshine](https://github.com/moonshine-ai/moonshine)** `★ 11.8k` · Low-latency speech-to-text, intent recognition and text-to-speech for building voice agents.
 - **[WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit)** `★ 11.5k` · Real-time local speech-to-text with streaming ASR, speaker diarization and translation.
@@ -125,18 +125,18 @@ Clone, generate and transcribe voices.
 - **[parakeet-mlx](https://github.com/senstella/parakeet-mlx)** `★ 1k` · Runs Nvidia's Parakeet speech models on Apple Silicon with MLX.
 - **[realtime-transcription-fastrtc](https://github.com/sofdog-gh/realtime-transcription-fastrtc)** `★ 708` · Real-time speech transcription with FastRTC and a local Whisper model.
 - **[bulk_transcribe_youtube_videos_from_playlist](https://github.com/Dicklesworthstone/bulk_transcribe_youtube_videos_from_playlist)** `★ 700` · Turns an entire YouTube playlist into transcripts using Whisper.
-- **[speech-to-phrase](https://github.com/OHF-Voice/speech-to-phrase)** `★ 379` · Fast, personalized local speech-to-text.
+- **[speech-to-phrase](https://github.com/OHF-Voice/speech-to-phrase)** `★ 380` · Fast, personalized local speech-to-text.
 - **[voice-activity-detection-vad-realtime](https://github.com/hanifabd/voice-activity-detection-vad-realtime)** `★ 115` · Realtime voice activity detection with simple voice bot and live transcription examples.
 - **[iPhone-Speech-To-Text](https://github.com/todoroo/iPhone-Speech-To-Text)** `★ 98` · Library from the Astrid iOS app that sends Speex audio to Google's voice API for speech-to-text.
 - **[ml-omni-router-moe-asr](https://github.com/apple-aiml-research/ml-omni-router-moe-asr)** `★ 20` · Apple research code for speech recognition with an omni-router mixture-of-experts model.
 
 ### Dictation and transcription apps
 
-- **[Handy](https://github.com/cjpais/Handy)** `★ 44.1k` · **Top pick.** Offline speech-to-text that types where you work.
+- **[Handy](https://github.com/cjpais/Handy)** `★ 44.2k` · **Top pick.** Offline speech-to-text that types where you work.
 - **[buzz](https://github.com/chidiwilliams/buzz)** `★ 23.7k` · Transcribes and translates audio offline on your computer using OpenAI's Whisper.
 - **[openwhispr](https://github.com/OpenWhispr/openwhispr)** `★ 14.3k` · Voice-to-text dictation app with local and cloud models and bring-your-own keys.
 - **[FluidVoice](https://github.com/altic-dev/FluidVoice)** `★ 13.9k` · macOS dictation app with on-device speech-to-text and a custom-trained AI enhancement model.
-- **[hex](https://github.com/anomalyco/hex)** `★ 12.2k` · Dictates speech into text locally on macOS, Windows and Linux.
+- **[hex](https://github.com/anomalyco/hex)** `★ 12.3k` · Dictates speech into text locally on macOS, Windows and Linux.
 - **[vibe](https://github.com/thewh1teagle/vibe)** `★ 8.6k` · Cross-platform desktop app that transcribes audio on your own machine.
 - **[VoiceInk](https://github.com/Beingpax/VoiceInk)** `★ 7.5k` · Open-source macOS voice-to-text app, an alternative to Superwhisper and Wispr Flow.
 - **[stt](https://github.com/jianchang512/stt)** `★ 4.9k` · Offline tool that turns audio and video into subtitles or text in JSON, SRT or plain text.
@@ -151,18 +151,18 @@ Clone, generate and transcribe voices.
 - **[bark](https://github.com/suno-ai/bark)** `★ 39.4k` · Text-prompted generative audio model from Suno.
 - **[voice-changer](https://github.com/w-okada/voice-changer)** `★ 21.7k` · Real-time voice changer.
 - **[ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook)** `★ 21k` · Converts e-books to audiobooks with 50+ TTS engines, voice cloning and 1696 languages.
-- **[ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)** `★ 16.8k` · Local text-to-music generation model with support for Mac and AMD GPUs.
+- **[ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5)** `★ 16.9k` · Local text-to-music generation model with support for Mac and AMD GPUs.
 - **[silero-vad](https://github.com/snakers4/silero-vad)** `★ 11k` · Pre-trained voice activity detector that finds speech in audio.
 - **[AudioGPT](https://github.com/AIGC-Audio/AudioGPT)** `★ 10.2k` · Research system for understanding and generating speech, music, sound and talking heads.
 - **[so-vits-svc-fork](https://github.com/voicepaw/so-vits-svc-fork)** `★ 9.3k` · Fork of a voice conversion model with realtime support and an improved interface.
-- **[earshot](https://github.com/Leonxlnx/earshot)** `★ 8k` · Gives coding agents ears to hear, review and make sound, running CPU-only.
+- **[earshot](https://github.com/Leonxlnx/earshot)** `★ 8.1k` · Gives coding agents ears to hear, review and make sound, running CPU-only.
 - **[podcastfy](https://github.com/souzatharsis/podcastfy)** `★ 6.9k` · Open-source Python alternative to NotebookLM's podcast feature for multimodal content.
 - **[ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio)** `★ 4.8k` · Speech processing toolkit with pretrained models for enhancement and separation.
 - **[Mubert-Text-to-Music](https://github.com/MubertAI/Mubert-Text-to-Music)** `★ 2.7k` · Notebook that shows prompt-based music generation through the Mubert API.
 - **[QuickPiperAudiobook](https://github.com/C-Loftus/QuickPiperAudiobook)** `★ 1.1k` · One command turns epub, mobi, txt, PDF and HTML files into an audiobook with Piper.
-- **[podcastr](https://github.com/adrianhajdin/podcastr)** `★ 775` · Tutorial AI podcast app that turns text into multi-voice audio, built with Next.js and Convex.
+- **[podcastr](https://github.com/adrianhajdin/podcastr)** `★ 774` · Tutorial AI podcast app that turns text into multi-voice audio, built with Next.js and Convex.
 - **[personalized-podcast](https://github.com/zarazhangrui/personalized-podcast)** `★ 447` · Turns any content into a personalized AI podcast where you control the script, voices and hosts.
-- **[claude-music](https://github.com/AgriciDaniel/claude-music)** `★ 130` · Claude Code skill that generates full songs from a prompt with ACE-Step 1.5.
+- **[claude-music](https://github.com/AgriciDaniel/claude-music)** `★ 133` · Claude Code skill that generates full songs from a prompt with ACE-Step 1.5.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -174,7 +174,7 @@ From script to finished cut.
 
 ### Video generation models and tools
 
-- **[artcraft](https://github.com/storytold/artcraft)** `★ 44.4k` · Crafting engine for artists, designers and filmmakers with AI image and video generation.
+- **[artcraft](https://github.com/storytold/artcraft)** `★ 44.5k` · Crafting engine for artists, designers and filmmakers with AI image and video generation.
 - **[Open-Sora](https://github.com/hpcaitech/Open-Sora)** `★ 30k` · Open text-to-video generation.
 - **[CogVideo](https://github.com/zai-org/CogVideo)** `★ 13.4k` · Text and image to video generation models, CogVideoX and CogVideo.
 - **[open-higgsfield](https://github.com/wide-trace/open-higgsfield)** `★ 13.4k` · Image and video generation studio with one prompt bar, per-model settings and a single gallery.
@@ -188,45 +188,45 @@ From script to finished cut.
 - **[VideoGPT](https://github.com/wilson1yan/VideoGPT)** `★ 1.1k` · Video generation with a VQ-VAE and a transformer.
 - **[cli](https://github.com/higgsfield-ai/cli)** `★ 760` · Command-line client that generates images, video, 3D and audio with Higgsfield AI models.
 - **[UniVideo](https://github.com/KlingAIResearch/UniVideo)** `★ 577` · Unified model for video understanding, generation and editing.
-- **[ai-video-generator-claude](https://github.com/rediumvex/ai-video-generator-claude)** `★ 567` · Ten Claude skills that generate AI video prompts for Seedance 2.0 on Higgsfield.
+- **[ai-video-generator-claude](https://github.com/rediumvex/ai-video-generator-claude)** `★ 570` · Ten Claude skills that generate AI video prompts for Seedance 2.0 on Higgsfield.
 - **[ComfyUI-HunyuanLoom](https://github.com/logtd/ComfyUI-HunyuanLoom)** `★ 494` · ComfyUI nodes for editing videos with the Hunyuan Video model.
-- **[ATAS](https://github.com/ziplab/ATAS)** `★ 285` · World-state-centric multi-agent framework for video generation with spatial consistency.
+- **[ATAS](https://github.com/ziplab/ATAS)** `★ 287` · World-state-centric multi-agent framework for video generation with spatial consistency.
 - **[ComfyUI_MinimaxH3_AutoContext](https://github.com/supElement/ComfyUI_MinimaxH3_AutoContext)** `★ 41` · ComfyUI node for long video generation that avoids memory limits with segmented inference.
 - **[open-video-studio](https://github.com/tonbistudio/open-video-studio)** `★ 27` · Local-first studio for generating and comparing AI videos through OpenRouter video models.
 
 ### Agentic video editing
 
-- **[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)** `★ 91.5k` · **Top pick.** Agentic video editing pipeline.
-- **[video-use](https://github.com/browser-use/video-use)** `★ 32.8k` · **Top pick.** Lets coding agents edit videos.
-- **[rea-video](https://github.com/JuneYaooo/rea-video)** `★ 22.3k` · Breaks down videos shot by shot to show how each was made and how to recreate it.
+- **[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)** `★ 91.7k` · **Top pick.** Agentic video editing pipeline.
+- **[video-use](https://github.com/browser-use/video-use)** `★ 32.9k` · **Top pick.** Lets coding agents edit videos.
+- **[rea-video](https://github.com/JuneYaooo/rea-video)** `★ 22.6k` · Breaks down videos shot by shot to show how each was made and how to recreate it.
 - **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** `★ 19k` · Lets coding agents cut, caption, reframe and export local video with 42 FFmpeg tools.
 - **[FunClip](https://github.com/modelscope/FunClip)** `★ 6.7k` · Video transcription, subtitle and LLM-assisted clipping tool with a local Gradio UI.
 - **[herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)** `★ 3.9k` · Kit of 15 skills for editing videos, reels and Shorts with Codex or Claude Code.
-- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** `★ 3.8k` · Local-first conversational AI video editor with a multi-track timeline, skills and MCP.
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** `★ 3.9k` · Local-first conversational AI video editor with a multi-track timeline, skills and MCP.
 - **[videoeditor](https://github.com/trykimu/videoeditor)** `★ 2.3k` · AI-powered CapCut and Canva alternative whose assistant generates edits, timing and layouts.
 - **[open-edit](https://github.com/veedstudio/open-edit)** `★ 1.9k` · Agent-driven editing pipeline for subtitles, motion graphics, slides and rendered video.
 - **[pireel](https://github.com/pireel/pireel)** `★ 1.6k` · Open-source CapCut and ChatCut alternative that any AI agent can drive over MCP.
 - **[agent-plugin](https://github.com/ChatCut-Inc/agent-plugin)** `★ 1.2k` · Plugins that connect Codex, Claude Code and other agents to ChatCut for video editing.
 - **[rescript](https://github.com/wassgha/rescript)** `★ 1.2k` · Browser-based video and audio editor that edits media through its transcript.
 - **[StoryToolkitAI](https://github.com/octimot/StoryToolkitAI)** `★ 1.1k` · AI editing tool that transcribes, understands and searches footage, integrated with DaVinci Resolve.
-- **[kinocut](https://github.com/KyaniteLabs/kinocut)** `★ 333` · Guardrailed video editing MCP server for AI agents built on FFmpeg and Hyperframes.
-- **[cut-motion](https://github.com/Endless1936/cut-motion)** `★ 294` · Natural-language workflow that turns talking-head footage into tightly edited videos with captions.
+- **[kinocut](https://github.com/KyaniteLabs/kinocut)** `★ 334` · Guardrailed video editing MCP server for AI agents built on FFmpeg and Hyperframes.
+- **[cut-motion](https://github.com/Endless1936/cut-motion)** `★ 295` · Natural-language workflow that turns talking-head footage into tightly edited videos with captions.
 - **[mrpaidsocial-video-editor-agent](https://github.com/mrpaidsocial/mrpaidsocial-video-editor-agent)** `★ 243` · Claude Code skill pack that edits short-form videos end to end, including style cloning.
 - **[vidpipe](https://github.com/htekdev/vidpipe)** `★ 240` · CLI that turns video recordings into captioned shorts and social posts, cutting silence on the way.
 - **[fangxin-cut-skill](https://github.com/Fangx-AI/fangxin-cut-skill)** `★ 188` · Lets an agent split recordings, pick takes and edit talking-head and screen-demo footage.
 - **[easyedit](https://github.com/blixvip/easyedit)** `★ 173` · Builds a fan edit from a movie name: a captioned speech cut, then a beat-synced montage.
 - **[AIEV](https://github.com/notivn/AIEV)** `★ 170` · Claude directs HyperFrames and Remotion to edit video automatically with motion graphics.
-- **[naive-video-skill](https://github.com/naive-kun/naive-video-skill)** `★ 138` · Codex skill that turns talking-head videos into captioned, animated final videos.
+- **[naive-video-skill](https://github.com/naive-kun/naive-video-skill)** `★ 139` · Codex skill that turns talking-head videos into captioned, animated final videos.
 - **[yh-chatcut-skills](https://github.com/yihui-dev/yh-chatcut-skills)** `★ 101` · Open-source video skills for ChatCut editing and timestamp-accurate SRT generation.
 - **[hyperframes-video-pipeline](https://github.com/nateherkai/hyperframes-video-pipeline)** `★ 88` · Superseded video editing and motion graphics kit, merged into hyperframes-student-kit.
-- **[alexs-davinci-editing-skills](https://github.com/Forward-Future/alexs-davinci-editing-skills)** `★ 60` · Four free agent skills for DaVinci Resolve editing.
+- **[alexs-davinci-editing-skills](https://github.com/Forward-Future/alexs-davinci-editing-skills)** `★ 61` · Four free agent skills for DaVinci Resolve editing.
 - **[ChatCut](https://github.com/akhil-datla/ChatCut)** `★ 14` · Adobe Premiere Pro plugin that edits video from natural-language commands.
 - **[ai-trim-engine](https://github.com/Arsenic-23/ai-trim-engine)** `★ 2` · Plans and renders video trims from natural-language prompts over a semantic video index.
 
 ### Shorts, clips and channels
 
-- **[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** `★ 151.1k` · **Top pick.** Turns a topic into a finished short video with script, voice and footage.
-- **[Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)** `★ 25.5k` · Canvas-based tool for AI short drama, storyboards and image-to-video generation.
+- **[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** `★ 151.2k` · **Top pick.** Turns a topic into a finished short video with script, voice and footage.
+- **[Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)** `★ 25.7k` · Canvas-based tool for AI short drama, storyboards and image-to-video generation.
 - **[MoneyPrinter](https://github.com/FujiwaraChoki/MoneyPrinter)** `★ 14.4k` · Automates the creation of YouTube Shorts using MoviePy.
 - **[openshorts](https://github.com/mutonby/openshorts)** `★ 10.9k` · Open-source clip generator that turns long videos into 9:16 shorts with AI moment detection.
 - **[ShortGPT](https://github.com/RayVentura/ShortGPT)** `★ 8.3k` · Experimental AI framework for automating YouTube Shorts and TikTok channels.
@@ -234,19 +234,19 @@ From script to finished cut.
 - **[short-video-factory](https://github.com/YILS-LIN/short-video-factory)** `★ 6.6k` · Desktop tool that generates product marketing and general short videos with AI batch editing.
 - **[youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent)** `★ 5.9k` · Self-hosted AI agent that runs a YouTube channel end to end, with your approval before each upload.
 - **[automate-faceless-content](https://github.com/cporter202/automate-faceless-content)** `★ 3.4k` · Guide to automating faceless short and long-form video content, from idea to scheduled posts.
-- **[clips-studio](https://github.com/ColinGPT9/clips-studio)** `★ 941` · Open-source AI clipper that turns long stream VODs into captioned short-form videos.
-- **[AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory)** `★ 900` · Turns one topic into a multilingual YouTube video using Claude agents and Remotion.
+- **[clips-studio](https://github.com/ColinGPT9/clips-studio)** `★ 946` · Open-source AI clipper that turns long stream VODs into captioned short-form videos.
+- **[AI-Video-Factory](https://github.com/ersinkoc/AI-Video-Factory)** `★ 901` · Turns one topic into a multilingual YouTube video using Claude agents and Remotion.
 - **[podcast-maker](https://github.com/FelippeChemello/podcast-maker)** `★ 713` · Automated video maker that turns newsletters into daily YouTube videos with motion graphics and TTS.
+- **[opensource-clipping](https://github.com/NaufalRizqullah/opensource-clipping)** `★ 690` · AI auto-clipper that turns long videos and podcasts into shorts with face tracking.
 - **[Automatic-Youtube-Reddit-Text-To-Speech-Video-Generator-and-Uploader](https://github.com/HA6Bots/Automatic-Youtube-Reddit-Text-To-Speech-Video-Generator-and-Uploader)** `★ 688` · Pulls scripts from Reddit, lets you edit them, then makes and uploads text-to-speech videos.
-- **[opensource-clipping](https://github.com/NaufalRizqullah/opensource-clipping)** `★ 685` · AI auto-clipper that turns long videos and podcasts into shorts with face tracking.
-- **[claude-faceless-shorts-creator](https://github.com/hassancs91/claude-faceless-shorts-creator)** `★ 477` · Faceless YouTube Shorts factory driven by Claude Code, with Remotion visuals and ElevenLabs voice.
-- **[gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation)** `★ 405` · Autonomous Python pipeline that uses LLMs such as Gemini to generate YouTube content.
+- **[claude-faceless-shorts-creator](https://github.com/hassancs91/claude-faceless-shorts-creator)** `★ 479` · Faceless YouTube Shorts factory driven by Claude Code, with Remotion visuals and ElevenLabs voice.
+- **[gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation)** `★ 408` · Autonomous Python pipeline that uses LLMs such as Gemini to generate YouTube content.
 - **[Clip-Anything](https://github.com/SamurAIGPT/Clip-Anything)** `★ 327` · Clips any moment from any video based on text prompts.
 - **[SaarD00/AI-Youtube-Shorts-Generator](https://github.com/SaarD00/AI-Youtube-Shorts-Generator)** `★ 304` · Automated faceless video factory that turns trending topics into short videos.
 - **[OpenReels](https://github.com/tsensei/OpenReels)** `★ 281` · Open-source AI pipeline that turns a topic into a YouTube, Instagram or TikTok Short.
-- **[ViralMint](https://github.com/openclaw-easy/ViralMint)** `★ 261` · Local-first video pipeline that scouts trends, clips long videos and makes captioned shorts.
+- **[ViralMint](https://github.com/openclaw-easy/ViralMint)** `★ 264` · Local-first video pipeline that scouts trends, clips long videos and makes captioned shorts.
 - **[niwo-render-everything](https://github.com/MontageAI/niwo-render-everything)** `★ 253` · Agent skill that turns any content into a short video.
-- **[podcast-shorts-factory](https://github.com/krakonjac300-pixel/podcast-shorts-factory)** `★ 152` · Multi-agent pipeline that cuts long podcasts into short vertical videos using free AI providers.
+- **[podcast-shorts-factory](https://github.com/bynikomurphy/podcast-shorts-factory)** `★ 152` · Multi-agent pipeline that cuts long podcasts into short vertical videos using free AI providers.
 - **[ContentMachine](https://github.com/Saganaki22/ContentMachine)** `★ 147` · All-in-one AI pipeline that turns a topic into a cinematic, documentary-style video.
 - **[video-factory](https://github.com/LordVayron/video-factory)** `★ 83` · Lets a coding agent generate UGC ads, micro-dramas and other video through hosted media APIs.
 - **[ZeroCost-Shorts](https://github.com/igennova/ZeroCost-Shorts)** `★ 81` · Fully automated faceless YouTube Shorts pipeline where AI writes the script and speaks it.
@@ -268,9 +268,9 @@ From script to finished cut.
 
 ### Avatars and lip sync
 
-- **[LivePortrait](https://github.com/KlingAIResearch/LivePortrait)** `★ 19.9k` · Portrait animation that brings still portraits to life.
+- **[LivePortrait](https://github.com/KlingAIResearch/LivePortrait)** `★ 20k` · Portrait animation that brings still portraits to life.
 - **[Duix-Avatar](https://github.com/duixcom/Duix-Avatar)** `★ 17k` · Open-source digital human avatars.
-- **[LiveTalking](https://github.com/lipku/LiveTalking)** `★ 12.2k` · Real-time interactive streaming digital human.
+- **[LiveTalking](https://github.com/lipku/LiveTalking)** `★ 12.3k` · Real-time interactive streaming digital human.
 - **[LatentSync](https://github.com/bytedance/LatentSync)** `★ 6.5k` · Lip-sync model built on Stable Diffusion.
 - **[PersonaLive](https://github.com/GVCLab/PersonaLive)** `★ 4.5k` · Expressive portrait image animation for live streaming, from a CVPR 2026 paper.
 - **[opentalking](https://github.com/datascale-ai/opentalking)** `★ 3.6k` · Open-source AI digital human framework with real-time conversation.
@@ -278,7 +278,7 @@ From script to finished cut.
 - **[digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo)** `★ 2.5k` · Turns one photo into talking-head digital-human videos through an agent skill and MCP tools.
 - **[awesome-digital-human](https://github.com/weihaox/awesome-digital-human)** `★ 2k` · Curated list on digital humans: human modeling, avatar generation, animation and virtual try-on.
 - **[SyncTalk](https://github.com/ZiqiaoPeng/SyncTalk)** `★ 1.6k` · CVPR 2024 code for synchronized audio-driven talking head synthesis.
-- **[openspline](https://github.com/openspline/openspline)** `★ 506` · Generates realtime avatar video for a voice AI, running locally.
+- **[openspline](https://github.com/openspline/openspline)** `★ 510` · Generates realtime avatar video for a voice AI, running locally.
 
 ### Watch and summarize video
 
@@ -287,7 +287,7 @@ From script to finished cut.
 - **[video-analyzer](https://github.com/byjlw/video-analyzer)** `★ 1.6k` · Analyzes videos with LLMs, computer vision and automatic speech recognition.
 - **[claude-watch](https://github.com/taoufik123-collab/claude-watch)** `★ 1.3k` · Skill that lets Claude watch a video through scene-change frames and a transcript, then report.
 - **[Youtube-playlist-to-formatted-text](https://github.com/Ebrizzzz/Youtube-playlist-to-formatted-text)** `★ 592` · Desktop app that extracts YouTube playlist transcripts and formats them with Gemini models.
-- **[watch](https://github.com/mathiaschu/watch)** `★ 186` · Claude skill that downloads a video, extracts frames and transcribes it.
+- **[watch](https://github.com/mathiaschu/watch)** `★ 188` · Claude skill that downloads a video, extracts frames and transcribes it.
 - **[AI-Video-Summarizer](https://github.com/siddharthsky/AI-Video-Summarizer)** `★ 99` · Summarizes YouTube videos and generates timestamps with Gemini Pro or OpenAI GPT.
 - **[youtubegist](https://github.com/shajidhasan/youtubegist)** `★ 62` · Summarizes YouTube videos with an LLM.
 - **[video-input-to-modern-llm](https://github.com/dreamers-laboratory/video-input-to-modern-llm)** `★ 54` · Lets an LLM watch a video through ffmpeg frame sampling without overflowing its context window.
@@ -307,47 +307,47 @@ Video you can diff: HTML, React and Python become film.
 
 ### Video-as-code frameworks
 
-- **[hyperframes](https://github.com/heygen-com/hyperframes)** `★ 115.1k` · **Top pick.** HTML-to-video framework built for agents: write HTML, render video.
-- **[openfilm](https://github.com/openfilm/openfilm)** `★ 11.4k` · Lets coding agents build videos as HTML motion graphics and edit each scene in an editor.
-- **[fframes](https://github.com/dmtrKovalenko/fframes)** `★ 7.9k` · Fast programmatic video rendering framework written in Rust.
-- **[raea](https://github.com/shinyobjectz/raea)** `★ 6.6k` · Renders agent-written React and TypeScript scenes into video, motion graphics and 3D.
+- **[hyperframes](https://github.com/heygen-com/hyperframes)** `★ 115.8k` · **Top pick.** HTML-to-video framework built for agents: write HTML, render video.
+- **[openfilm](https://github.com/openfilm/openfilm)** `★ 11.6k` · Lets coding agents build videos as HTML motion graphics and edit each scene in an editor.
+- **[fframes](https://github.com/dmtrKovalenko/fframes)** `★ 8k` · Fast programmatic video rendering framework written in Rust.
+- **[raea](https://github.com/shinyobjectz/raea)** `★ 6.9k` · Renders agent-written React and TypeScript scenes into video, motion graphics and 3D.
 - **[manimgx](https://github.com/academa-labs/manimgx)** `★ 3.2k` · Animation engine for agents with Manim's Python API on a Rust GPU core for math and 3D videos.
 - **[snapcn](https://github.com/shadcn-labs/snapcn)** `★ 822` · shadcn registry of Remotion components for product demo videos.
-- **[hyperframes-launches](https://github.com/heygen-com/hyperframes-launches)** `★ 784` · Open-source compositions behind HeyGen's product launch videos, made with HyperFrames.
+- **[hyperframes-launches](https://github.com/heygen-com/hyperframes-launches)** `★ 788` · Open-source compositions behind HeyGen's product launch videos, made with HyperFrames.
 - **[ff-tracking](https://github.com/mrsarac/ff-tracking)** `★ 685` · Code-only fframes film made with Claude Code, in which a camera tracks an AI agent's terminal.
 - **[template-prompt-to-motion-graphics-saas](https://github.com/remotion-dev/template-prompt-to-motion-graphics-saas)** `★ 306` · Remotion template for a SaaS that turns prompts into motion graphics.
 
 ### Motion graphics skills
 
-- **[brag](https://github.com/latent-spaces/brag)** `★ 25k` · **Top pick.** Agent skill that turns a finished project into a short, shareable launch video with one command.
-- **[remotion-dev/skills](https://github.com/remotion-dev/skills)** `★ 10.4k` · **Top pick.** Agent skills for Remotion, so coding agents can build videos in React.
-- **[lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** `★ 33.9k` · Toolbox of 59 ready-made film styles for Claude Code, extendable with your own.
-- **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `★ 29.5k` · Skill for Claude Code and Codex that makes cinematic product promos with Remotion.
-- **[openmotion](https://github.com/nexu-io/openmotion)** `★ 21.2k` · Turns a reference video into editable motion graphics and exports MP4s for social platforms.
-- **[awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)** `★ 18.2k` · Collection of videos made with Claude Opus 5.5, with the prompts behind each one.
+- **[brag](https://github.com/latent-spaces/brag)** `★ 25.1k` · **Top pick.** Agent skill that turns a finished project into a short, shareable launch video with one command.
+- **[remotion-dev/skills](https://github.com/remotion-dev/skills)** `★ 10.5k` · **Top pick.** Agent skills for Remotion, so coding agents can build videos in React.
+- **[lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** `★ 34.2k` · Toolbox of 59 ready-made film styles for Claude Code, extendable with your own.
+- **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** `★ 29.7k` · Skill for Claude Code and Codex that makes cinematic product promos with Remotion.
+- **[openmotion](https://github.com/nexu-io/openmotion)** `★ 21.3k` · Turns a reference video into editable motion graphics and exports MP4s for social platforms.
+- **[awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)** `★ 18.3k` · Collection of videos made with Claude Opus 5.5, with the prompts behind each one.
 - **[huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** `★ 9.2k` · Agent skill with 35 art styles and 9 explainer grammars that animates visuals with code.
 - **[onetake](https://github.com/feitangyuan/onetake)** `★ 5.4k` · Skill for motion films with one continuous camera where each beat grows out of the last.
 - **[anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** `★ 4.3k` · Claude Code and Codex skill that turns a topic into a narrated explainer video.
 - **[bang-motion](https://github.com/bangtutorial/bang-motion)** `★ 4k` · Agent skill for browser motion graphics: openers, promos, bumpers, kinetic type and explainers.
-- **[ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase)** `★ 3.8k` · Starter kit for animating hand-painted cartoon characters in p5.js with a model-guided emotion set.
-- **[motion-skills](https://github.com/iart-ai/motion-skills)** `★ 3.8k` · 50 skills that teach coding agents to make motion graphics, animation and video.
+- **[motion-skills](https://github.com/iart-ai/motion-skills)** `★ 3.9k` · 50 skills that teach coding agents to make motion graphics, animation and video.
+- **[ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase)** `★ 3.9k` · Starter kit for animating hand-painted cartoon characters in p5.js with a model-guided emotion set.
 - **[Papermorph](https://github.com/DozenTwelve/Papermorph)** `★ 3.5k` · Skill that turns books into animated, narrated, interactive web experiences.
-- **[anidoodle](https://github.com/alexgreensh/anidoodle)** `★ 3.4k` · Agent skill that writes art and animation as code: illustrations, loops, web art and launch videos.
-- **[vibe-motion/skills](https://github.com/vibe-motion/skills)** `★ 3.1k` · Unmaintained agent skills for small motion graphics such as ruler progress bars and typing demos.
+- **[anidoodle](https://github.com/alexgreensh/anidoodle)** `★ 3.5k` · Agent skill that writes art and animation as code: illustrations, loops, web art and launch videos.
+- **[vibe-motion/skills](https://github.com/vibe-motion/skills)** `★ 3.2k` · Unmaintained agent skills for small motion graphics such as ruler progress bars and typing demos.
 - **[pixel2motion](https://github.com/nolangz/pixel2motion)** `★ 2.8k` · Skill that turns raster logos into SVG animation, HTML demos and GIF or video previews.
 - **[motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)** `★ 2.5k` · Agent skill that makes AI-made videos look like the work of a motion designer.
 - **[code-animation-prompts](https://github.com/XiaoyeCodes/code-animation-prompts)** `★ 2.2k` · Skill of 341 code-animation style prompts that renders HTML motion videos.
 - **[reelmimic](https://github.com/edenfunf/reelmimic)** `★ 2.1k` · Takes a reference video and makes a new one in the same style with a Claude Code or Codex crew.
-- **[claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill)** `★ 2k` · Claude skill that teaches coding agents to create and edit motion graphics with Remotion.
+- **[claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill)** `★ 2.1k` · Claude skill that teaches coding agents to create and edit motion graphics with Remotion.
 - **[video-podcast-maker](https://github.com/Agents365-ai/video-podcast-maker)** `★ 1.8k` · Generates narrated 4K videos from a topic with local TTS and Remotion for social platforms.
 - **[TheoremExplainAgent](https://github.com/TIGER-AI-Lab/TheoremExplainAgent)** `★ 1.5k` · Official code for an ACL paper on agent-made Manim video explanations of theorems.
 - **[manim_skill](https://github.com/adithya-s-k/manim_skill)** `★ 1.5k` · Agent skills for Manim that create 3Blue1Brown-style animations.
 - **[claude-motion](https://github.com/us3ruseruseruser200/claude-motion)** `★ 1.2k` · Motion design toolkit for coding agents.
-- **[mortiflix-oss](https://github.com/GTKottman/mortiflix-oss)** `★ 721` · Local motion design studio where Claude builds the video step by step and you approve each stage.
+- **[mortiflix-oss](https://github.com/GTKottman/mortiflix-oss)** `★ 722` · Local motion design studio where Claude builds the video step by step and you approve each stage.
 - **[showtime](https://github.com/FavioVazquez/showtime)** `★ 363` · Local video studio where a coding agent directs and your machine renders a described video.
-- **[papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer)** `★ 336` · Agent skills and a Remotion library that generate short vertical cut-paper explainer reels.
-- **[html-anime](https://github.com/blixvip/html-anime)** `★ 296` · Turns a scene prompt into a shot sheet, then a coding agent draws the film in HTML.
-- **[claude-animation-skill](https://github.com/buildwithhanif/claude-animation-skill)** `★ 238` · Agent skill that writes hand-drawn 2D animation as code, with rigs, brush effects and sound.
+- **[papercut-explainer](https://github.com/0xS4N4TG/papercut-explainer)** `★ 337` · Agent skills and a Remotion library that generate short vertical cut-paper explainer reels.
+- **[html-anime](https://github.com/blixvip/html-anime)** `★ 299` · Turns a scene prompt into a shot sheet, then a coding agent draws the film in HTML.
+- **[claude-animation-skill](https://github.com/buildwithhanif/claude-animation-skill)** `★ 241` · Agent skill that writes hand-drawn 2D animation as code, with rigs, brush effects and sound.
 - **[videowright](https://github.com/scosman/videowright)** `★ 210` · Lets a coding agent build animated explainer videos.
 - **[kelvinkn17/skills](https://github.com/kelvinkn17/skills)** `★ 141` · Skill that draws isometric stickers and animates them on real keyframes.
 - **[hyperframes-helper](https://github.com/robonuggets/hyperframes-helper)** `★ 120` · Three-level kit for making HTML-to-MP4 motion-graphics videos with Hyperframes.
@@ -385,7 +385,7 @@ Generate, edit and upscale.
 
 ### ComfyUI ecosystem
 
-- **[ComfyUI](https://github.com/Comfy-Org/ComfyUI)** `★ 153.5k` · **Top pick.** Node-based image and video generation.
+- **[ComfyUI](https://github.com/Comfy-Org/ComfyUI)** `★ 153.7k` · **Top pick.** Node-based image and video generation.
 - **[ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager)** `★ 17.2k` · Extension for ComfyUI that adds management functions such as installing add-ons.
 - **[ComfyUI-Workflows-ZHO](https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO)** `★ 8.1k` · Collection of ComfyUI workflows.
 - **[ComfyUI-Copilot](https://github.com/ATH-MaaS/ComfyUI-Copilot)** `★ 5.6k` · AI-powered custom node for ComfyUI that assists with workflow automation.
@@ -397,8 +397,8 @@ Generate, edit and upscale.
 - **[VibeVoice-ComfyUI](https://github.com/Enemyx-net/VibeVoice-ComfyUI)** `★ 1.6k` · Integration that brings Microsoft's VibeVoice text-to-speech model into ComfyUI.
 - **[ComfyUI-VibeVoice](https://github.com/wildminder/ComfyUI-VibeVoice)** `★ 616` · ComfyUI custom node for VibeVoice TTS with expressive, long-form, multi-speaker audio.
 - **[comfyui-custom-node-skills](https://github.com/jtydhr88/comfyui-custom-node-skills)** `★ 330` · Claude Code skills for developing ComfyUI custom nodes.
-- **[ComfyUI-Anima-Ref-Adapter](https://github.com/ArcAnima/ComfyUI-Anima-Ref-Adapter)** `★ 289` · Nodes for reference-image character and style transfer with the Anima model in ComfyUI.
-- **[ComfyUI-Whisper](https://github.com/yuvraj108c/ComfyUI-Whisper)** `★ 285` · ComfyUI nodes that transcribe audio with Whisper and add subtitles to videos.
+- **[ComfyUI-Anima-Ref-Adapter](https://github.com/ArcAnima/ComfyUI-Anima-Ref-Adapter)** `★ 293` · Nodes for reference-image character and style transfer with the Anima model in ComfyUI.
+- **[ComfyUI-Whisper](https://github.com/yuvraj108c/ComfyUI-Whisper)** `★ 286` · ComfyUI nodes that transcribe audio with Whisper and add subtitles to videos.
 - **[ComfyUI_PromptManager](https://github.com/ComfyAssets/ComfyUI_PromptManager)** `★ 197` · Prompt management for ComfyUI with search, tagging, star ratings and an integrated image gallery.
 - **[ComfyUI-EBU-LMStudio](https://github.com/burnsbert/ComfyUI-EBU-LMStudio)** `★ 54` · ComfyUI custom nodes for loading, managing and calling language models in LM Studio.
 
@@ -427,9 +427,9 @@ Generate, edit and upscale.
 
 ### Upscaling, cleanup and editing
 
-- **[upscayl](https://github.com/upscayl/upscayl)** `★ 55.1k` · **Top pick.** Free AI image upscaler for desktop.
-- **[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)** `★ 38.4k` · Upscales and restores images and video with a GAN model trained for real-world degradation.
-- **[rembg](https://github.com/danielgatis/rembg)** `★ 26.4k` · Tool that removes the background from images.
+- **[upscayl](https://github.com/upscayl/upscayl)** `★ 55.2k` · **Top pick.** Free AI image upscaler for desktop.
+- **[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)** `★ 38.5k` · Upscales and restores images and video with a GAN model trained for real-world degradation.
+- **[rembg](https://github.com/danielgatis/rembg)** `★ 26.5k` · Tool that removes the background from images.
 - **[backgroundremover](https://github.com/nadermx/backgroundremover)** `★ 8.2k` · Command-line tool that removes backgrounds from images and video with AI.
 - **[background-removal-js](https://github.com/imgly/background-removal-js)** `★ 7.4k` · Removes image backgrounds in the browser with no server and no extra cost.
 - **[inpaint-web](https://github.com/lxfater/inpaint-web)** `★ 6.1k` · Browser-based inpainting and image upscaling powered by WebGPU and WASM.
@@ -439,7 +439,7 @@ Generate, edit and upscale.
 - **[img2img-turbo](https://github.com/GaParmar/img2img-turbo)** `★ 2.5k` · One-step image-to-image translation with Stable Diffusion turbo.
 - **[CorridorKey2.0](https://github.com/nikopueringer/CorridorKey2.0)** `★ 2.4k` · Machine-learning green and blue screen keyer for VFX video matting.
 - **[image-extender](https://github.com/boona13/image-extender)** `★ 1.1k` · Web app that extends an image in any direction with Gemini through OpenRouter.
-- **[kokon](https://github.com/GabrieleLozupone/kokon)** `★ 583` · Edits photos from text descriptions on your own GPU, with an MCP server for agents.
+- **[kokon](https://github.com/GabrieleLozupone/kokon)** `★ 586` · Edits photos from text descriptions on your own GPU, with an MCP server for agents.
 - **[Upscaler](https://github.com/hollowaykeanho/Upscaler)** `★ 503` · Consolidates compiled open-source AI image and video upscalers into one CLI-friendly tool.
 
 ### Image generation skills and prompts
@@ -447,23 +447,23 @@ Generate, edit and upscale.
 - **[awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts)** `★ 17.5k` · GPT-Image-2 API usage and prompt collection.
 - **[awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)** `★ 14.2k` · Prompt library for Nano Banana Pro image generation with 10,000+ prompts and preview images.
 - **[MidJourney-Styles-and-Keywords-Reference](https://github.com/willwulfken/MidJourney-Styles-and-Keywords-Reference)** `★ 12.4k` · Reference of Midjourney styles and keywords for use in prompts.
+- **[agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** `★ 11.1k` · Agent skill that turns prompts into 2D sprite sheets, maps, PNG frames and animated GIFs.
 - **[awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro)** `★ 10.5k` · Curated Nano Banana Pro prompts and examples.
 - **[awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)** `★ 10.4k` · Prompt library for GPT Image 2 with 2000+ prompts, preview images and 16 languages.
-- **[agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** `★ 9.3k` · Agent skill that turns prompts into 2D sprite sheets, maps, PNG frames and animated GIFs.
 - **[OpenPromptStudio](https://github.com/Moonvy/OpenPromptStudio)** `★ 6.8k` · Visual editor for Midjourney prompts with translation, categories and a prompt dictionary.
 - **[GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill)** `★ 6.4k` · Prompt gallery, agent skill and CLI for OpenAI GPT Image generation and editing.
 - **[higgsfield-ai/skills](https://github.com/higgsfield-ai/skills)** `★ 2.3k` · Agent skills for image and video generation and visual brand systems through Higgsfield AI.
 - **[PromptFill](https://github.com/TanShilongMario/PromptFill)** `★ 2k` · Tool to build, manage and iterate prompt templates for AI image generation.
-- **[banana-claude](https://github.com/AgriciDaniel/banana-claude)** `★ 1.3k` · Claude Code skill that generates images with Gemini and acts as a creative director.
+- **[banana-claude](https://github.com/AgriciDaniel/banana-claude)** `★ 1.4k` · Claude Code skill that generates images with Gemini and acts as a creative director.
 - **[AI-Visual-Prompt-Cookbook](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook)** `★ 1k` · Plug-and-play JSON style prompts for Nano Banana Pro, GPT Image and Midjourney.
-- **[shisei](https://github.com/wquguru/shisei)** `★ 655` · Provides a CC0 library of mannequin pose references for AI image generation tools.
-- **[deepseek-whalechan](https://github.com/Neko3000/deepseek-whalechan)** `★ 597` · Fan-made spec, assets and skills that keep Whale-chan, an unofficial DeepSeek mascot, consistent.
-- **[gpt-image2-ecommerce](https://github.com/buluslan/gpt-image2-ecommerce)** `★ 481` · Skill that generates e-commerce product images from 39 scenario templates with GPT-Image models.
+- **[shisei](https://github.com/wquguru/shisei)** `★ 658` · Provides a CC0 library of mannequin pose references for AI image generation tools.
+- **[deepseek-whalechan](https://github.com/Neko3000/deepseek-whalechan)** `★ 599` · Fan-made spec, assets and skills that keep Whale-chan, an unofficial DeepSeek mascot, consistent.
+- **[gpt-image2-ecommerce](https://github.com/buluslan/gpt-image2-ecommerce)** `★ 483` · Skill that generates e-commerce product images from 39 scenario templates with GPT-Image models.
 - **[ChatGPT-MidJourney-prompt](https://github.com/awekrx/ChatGPT-MidJourney-prompt)** `★ 346` · ChatGPT-based prompt generator that simplifies writing Midjourney prompts.
-- **[PromptDirector](https://github.com/wchao6891/PromptDirector)** `★ 340` · Local-first Chrome extension to save images, videos and prompts, with 2,000+ curated cases.
+- **[PromptDirector](https://github.com/wchao6891/PromptDirector)** `★ 341` · Local-first Chrome extension to save images, videos and prompts, with 2,000+ curated cases.
 - **[gpt-image-2-skill](https://github.com/robonuggets/gpt-image-2-skill)** `★ 74` · Claude Code skill for GPT Image 2 with text-to-image and edit endpoints and Fal AI integration.
 - **[higgsfield-skill](https://github.com/robonuggets/higgsfield-skill)** `★ 73` · Claude Code skill that reaches 30+ image and video models through one Higgsfield MCP.
-- **[fantastic-posters](https://github.com/robonuggets/fantastic-posters)** `★ 65` · Generates posters in 31 visual styles with GPT Image 2 and picks the style from your brief.
+- **[fantastic-posters](https://github.com/robonuggets/fantastic-posters)** `★ 66` · Generates posters in 31 visual styles with GPT Image 2 and picks the style from your brief.
 - **[tensorslab/skills](https://github.com/tensorslab/skills)** `★ 17` · Claude Code skills for generating and processing images and other media with TensorLab.
 
 <sub><a href="#contents">back to contents</a></sub>
@@ -476,8 +476,8 @@ From prompt to model, rig and printable part.
 
 ### Text and image to 3D
 
-- **[img2threejs](https://github.com/img2threejs/img2threejs)** `★ 24k` · **Top pick.** Rebuilds the object in a reference image as a procedural, animation-ready Three.js model.
-- **[modly](https://github.com/lightningpixel/modly)** `★ 9.2k` · **Top pick.** Desktop app that generates 3D models from images or prompts with local AI on your GPU.
+- **[img2threejs](https://github.com/img2threejs/img2threejs)** `★ 24.1k` · **Top pick.** Rebuilds the object in a reference image as a procedural, animation-ready Three.js model.
+- **[modly](https://github.com/lightningpixel/modly)** `★ 9.3k` · **Top pick.** Desktop app that generates 3D models from images or prompts with local AI on your GPU.
 - **[image-blaster](https://github.com/neilsonnn/image-blaster)** `★ 13.2k` · Claude skills that turn one image into a 3D scene, meshes and sound effects with World Labs and FAL.
 - **[shap-e](https://github.com/openai/shap-e)** `★ 12.3k` · Generates 3D objects from text or images.
 - **[stable-dreamfusion](https://github.com/ashawkey/stable-dreamfusion)** `★ 8.9k` · Text-to-3D and image-to-3D generation with NeRF and Stable Diffusion, with mesh export.
@@ -507,8 +507,8 @@ From prompt to model, rig and printable part.
 - **[motionbricks](https://github.com/NVlabs/motionbricks)** `★ 2.1k` · Real-time motion generation with a modular latent generative model.
 - **[HumanML3D](https://github.com/EricGuo5513/HumanML3D)** `★ 1.6k` · Large 3D human motion dataset with text annotations.
 - **[text-to-motion](https://github.com/EricGuo5513/text-to-motion)** `★ 728` · Official code for generating diverse, natural 3D human motions from text (CVPR 2022).
-- **[prompt2rig](https://github.com/blendi-remade/prompt2rig)** `★ 649` · Turns a typed motion into a rigged character performance using GVHMR and Mixamo retargeting.
-- **[mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap)** `★ 510` · Turns video into Mixamo character animation using pose estimation and Blender retargeting.
+- **[prompt2rig](https://github.com/blendi-remade/prompt2rig)** `★ 650` · Turns a typed motion into a rigged character performance using GVHMR and Mixamo retargeting.
+- **[mixamo-llm-mocap](https://github.com/squall01337/mixamo-llm-mocap)** `★ 511` · Turns video into Mixamo character animation using pose estimation and Blender retargeting.
 
 ### AI for CAD and making
 
@@ -516,14 +516,14 @@ From prompt to model, rig and printable part.
 - **[CADAM](https://github.com/Adam-CAD/CADAM)** `★ 5.6k` · Open-source text-to-CAD web application.
 - **[Multi-Agent-CAD](https://github.com/Pan-Chera/Multi-Agent-CAD)** `★ 1.1k` · Multi-agent framework for text-to-CAD generation using constrained test-time compute.
 - **[DeepCAD](https://github.com/rundiwu/DeepCAD)** `★ 848` · Code for the ICCV 2021 paper on a deep generative network for CAD models.
-- **[Fusion360GalleryDataset](https://github.com/AutodeskAILab/Fusion360GalleryDataset)** `★ 790` · Data, tools and documentation of the Fusion 360 Gallery Dataset from Autodesk AI Lab.
-- **[nurb](https://github.com/Shpigford/nurb)** `★ 746` · Agentic CAD for 3D printing.
-- **[SOMA](https://github.com/Kai-Jungsthoefel/SOMA)** `★ 651` · Desktop app for designing parametric CadQuery models together with a coding agent.
+- **[Fusion360GalleryDataset](https://github.com/AutodeskAILab/Fusion360GalleryDataset)** `★ 791` · Data, tools and documentation of the Fusion 360 Gallery Dataset from Autodesk AI Lab.
+- **[nurb](https://github.com/Shpigford/nurb)** `★ 751` · Agentic CAD for 3D printing.
+- **[SOMA](https://github.com/Kai-Jungsthoefel/SOMA)** `★ 652` · Desktop app for designing parametric CadQuery models together with a coding agent.
 - **[Text2CAD](https://github.com/SadilKhan/Text2CAD)** `★ 511` · Generates sequential CAD designs from beginner- to expert-level text prompts (NeurIPS 2024).
-- **[PrintGuard](https://github.com/oliverbravery/PrintGuard)** `★ 451` · Local vision model that catches failed 3D prints on camera, pauses the printer and sends an alert.
-- **[bambu-studio-ai](https://github.com/heyixuan2/bambu-studio-ai)** `★ 369` · Agent skill for 3D printing on Bambu Lab that finds models on MakerWorld and Printables.
+- **[PrintGuard](https://github.com/oliverbravery/PrintGuard)** `★ 453` · Local vision model that catches failed 3D prints on camera, pauses the printer and sends an alert.
+- **[bambu-studio-ai](https://github.com/heyixuan2/bambu-studio-ai)** `★ 370` · Agent skill for 3D printing on Bambu Lab that finds models on MakerWorld and Printables.
 - **[ha-bambu-lab-p1-spaghetti-detection](https://github.com/nberktumer/ha-bambu-lab-p1-spaghetti-detection)** `★ 331` · Home Assistant integration that uses Obico's ML server to spot spaghetti and pause Bambu Lab prints.
-- **[design-os-3d-blender](https://github.com/jangtrinh/design-os-3d-blender)** `★ 153` · Agent operating system for Blender with a bpy knowledge base and a 3D-print production gate.
+- **[design-os-3d-blender](https://github.com/jangtrinh/design-os-3d-blender)** `★ 155` · Agent operating system for Blender with a bpy knowledge base and a 3D-print production gate.
 - **[fusion360-gpt-addin](https://github.com/STS-3D/fusion360-gpt-addin)** `★ 98` · Fusion 360 add-in that connects GPT to CAD design.
 
 <sub><a href="#contents">back to contents</a></sub>
@@ -536,20 +536,20 @@ Interfaces with taste.
 
 ### Design taste skills
 
-- **[impeccable](https://github.com/pbakaus/impeccable)** `★ 131.8k` · **Top pick.** Design skills that make agents build better UI.
-- **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** `★ 174k` · UI and UX design intelligence for agents.
-- **[taste-skill](https://github.com/Leonxlnx/taste-skill)** `★ 134.3k` · Give your coding agent design taste.
-- **[hallmark](https://github.com/Nutlope/hallmark)** `★ 73.2k` · Design skill for Claude Code, Cursor and Codex that counters generic AI-slop output.
-- **[emilkowalski/skills](https://github.com/emilkowalski/skills)** `★ 68.8k` · Agent skills for designers and engineers, from Emil Kowalski.
-- **[unslop](https://github.com/heydamir/unslop)** `★ 34.5k` · Claude skill that restyles AI-looking vibecoded UI into a deliberately designed interface.
-- **[huashu-design](https://github.com/alchaincyf/huashu-design)** `★ 32.9k` · Agent skill that turns one sentence into web, app, PPTX, animation and infographic designs.
+- **[impeccable](https://github.com/pbakaus/impeccable)** `★ 132.3k` · **Top pick.** Design skills that make agents build better UI.
+- **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** `★ 175k` · UI and UX design intelligence for agents.
+- **[taste-skill](https://github.com/Leonxlnx/taste-skill)** `★ 134.7k` · Give your coding agent design taste.
+- **[hallmark](https://github.com/Nutlope/hallmark)** `★ 73.5k` · Design skill for Claude Code, Cursor and Codex that counters generic AI-slop output.
+- **[emilkowalski/skills](https://github.com/emilkowalski/skills)** `★ 69k` · Agent skills for designers and engineers, from Emil Kowalski.
+- **[unslop](https://github.com/heydamir/unslop)** `★ 34.9k` · Claude skill that restyles AI-looking vibecoded UI into a deliberately designed interface.
+- **[huashu-design](https://github.com/alchaincyf/huashu-design)** `★ 33k` · Agent skill that turns one sentence into web, app, PPTX, animation and infographic designs.
 - **[gsap-skills](https://github.com/greensock/gsap-skills)** `★ 20.6k` · Official AI skills that teach coding agents to use GSAP correctly.
 - **[stitch-skills](https://github.com/google-labs-code/stitch-skills)** `★ 19.1k` · Library of Agent Skills that work with the Stitch MCP server.
 - **[ai-design-skills](https://github.com/elayadesign/ai-design-skills)** `★ 18k` · Growing collection of design skills for AI coding tools such as Claude Code, Cursor and Codex.
 - **[jakubkrehel/skills](https://github.com/jakubkrehel/skills)** `★ 14.7k` · Agent skills that help coding agents build better interfaces.
-- **[MengTo/Skills](https://github.com/MengTo/Skills)** `★ 14.4k` · Agent skills for designers and builders using Codex, Claude, Cursor and other coding agents.
-- **[ui-skills](https://github.com/ibelick/ui-skills)** `★ 12.7k` · Agent skills for design engineers.
-- **[logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)** `★ 10.1k` · Agent skill for Claude, Gemini CLI and Codex that teaches logo principles, process and SVG craft.
+- **[MengTo/Skills](https://github.com/MengTo/Skills)** `★ 14.5k` · Agent skills for designers and builders using Codex, Claude, Cursor and other coding agents.
+- **[ui-skills](https://github.com/ibelick/ui-skills)** `★ 12.8k` · Agent skills for design engineers.
+- **[logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)** `★ 10.2k` · Agent skill for Claude, Gemini CLI and Codex that teaches logo principles, process and SVG craft.
 - **[scroll-craft](https://github.com/nateherkai/scroll-craft)** `★ 6.8k` · Agent skill for building immersive, scroll-driven websites with Codex, Claude Code and others.
 - **[appllama-skills](https://github.com/Appllama/appllama-skills)** `★ 6.5k` · Skills that generate native-style mobile app screens from top-grossing app patterns.
 - **[designer-skills](https://github.com/Owl-Listener/designer-skills)** `★ 3.8k` · Agent skills, commands and plugins for design work, from research to systems and UI.
@@ -562,54 +562,54 @@ Interfaces with taste.
 - **[genjutsu](https://github.com/AThevon/genjutsu)** `★ 1.1k` · Creative coding skills for Claude Code covering motion, micro-interactions and design systems.
 - **[VibeCurb](https://github.com/Yu-369/VibeCurb)** `★ 1k` · Injects design taste into AI workflows so agents stop producing generic AI slop.
 - **[auteur](https://github.com/agiwhitelist/auteur)** `★ 944` · Claude Code skill that directs a website like a film, with generated assets and a build step.
-- **[HIGAgentSkills](https://github.com/justinwetch/HIGAgentSkills)** `★ 885` · Gives coding agents Apple Human Interface Guidelines as skills for iOS and macOS design.
+- **[HIGAgentSkills](https://github.com/justinwetch/HIGAgentSkills)** `★ 887` · Gives coding agents Apple Human Interface Guidelines as skills for iOS and macOS design.
 - **[claude-code-ui-agents](https://github.com/mustafakendiguzel/claude-code-ui-agents)** `★ 798` · Collection of Claude agent prompts for UI/UX design, web development and frontend work.
 - **[tastemaker](https://github.com/codeswithroh/tastemaker)** `★ 677` · Claude Code skill that grounds generated UI in reference images and a per-developer taste profile.
-- **[better-design](https://github.com/marvkr/better-design)** `★ 642` · Design MCP server and shadcn/ui registry that give coding agents AI design systems.
+- **[better-design](https://github.com/marvkr/better-design)** `★ 644` · Design MCP server and shadcn/ui registry that give coding agents AI design systems.
 - **[agent-skills](https://github.com/sleekdotdesign/agent-skills)** `★ 611` · Official Sleek skill for creating and editing mobile app designs through its REST API.
-- **[intent](https://github.com/ghaida/intent)** `★ 327` · Specialized agents and skills for experience design and strategy.
-- **[design-taste](https://github.com/madebymustafa/design-taste)** `★ 263` · 24 agent skills that turn design taste into instructions across ten genre identities.
+- **[intent](https://github.com/ghaida/intent)** `★ 328` · Specialized agents and skills for experience design and strategy.
+- **[design-taste](https://github.com/madebymustafa/design-taste)** `★ 265` · 24 agent skills that turn design taste into instructions across ten genre identities.
 - **[animate-skill](https://github.com/delphi-ai/animate-skill)** `★ 220` · Claude Code skill for Next.js and React animations based on Emil Kowalski's course.
 - **[design-system](https://github.com/robonuggets/design-system)** `★ 161` · Skill that turns a brand reference into a design system page and a one-page A4 brand book PDF.
-- **[mobbin/skills](https://github.com/mobbin/skills)** `★ 146` · Gives coding agents Mobbin-based UI and UX design references and skills.
-- **[skill](https://github.com/21st-dev/skill)** `★ 73` · Agent skill that searches, installs and publishes shadcn-style UI components.
+- **[mobbin/skills](https://github.com/mobbin/skills)** `★ 149` · Gives coding agents Mobbin-based UI and UX design references and skills.
+- **[skill](https://github.com/21st-dev/skill)** `★ 75` · Agent skill that searches, installs and publishes shadcn-style UI components.
 - **[deskstudio](https://github.com/adityareddy-dev/deskstudio)** `★ 48` · Design studio that runs inside coding agents such as Claude Code and Codex.
 - **[mobbin-skill](https://github.com/ddruids/mobbin-skill)** `★ 43` · Runs structured UI and UX research on Mobbin data through an agent skill.
 - **[figma-maxxing](https://github.com/thiagoxikota/figma-maxxing)** `★ 13` · Eight agent skills for real Figma files, with 90 Plugin API gotchas and checks.
 
 ### AI design tools and canvases
 
-- **[open-design](https://github.com/nexu-io/open-design)** `★ 113.8k` · **Top pick.** Open-source AI design workspace.
+- **[open-design](https://github.com/nexu-io/open-design)** `★ 113.9k` · **Top pick.** Open-source AI design workspace.
 - **[onlook](https://github.com/onlook-dev/onlook)** `★ 28.8k` · Open-source AI-first design tool for visually building, styling and editing your code.
 - **[openui](https://github.com/wandb/openui)** `★ 23.1k` · Describe a UI in words and see it rendered live.
-- **[open-pencil](https://github.com/open-pencil/open-pencil)** `★ 11.5k` · AI-native, open-source design editor positioned as a Figma alternative.
+- **[open-pencil](https://github.com/open-pencil/open-pencil)** `★ 11.7k` · AI-native, open-source design editor positioned as a Figma alternative.
 - **[m3e-canvas](https://github.com/lnkiai/m3e-canvas)** `★ 11.3k` · Browser canvas to sketch Material 3 Expressive screens and turn them into vibe-coding prompts.
 - **[open-codesign](https://github.com/OpenCoworkAI/open-codesign)** `★ 8.4k` · Open-source Claude Design alternative that turns prompts into prototypes and slides.
-- **[agentation](https://github.com/benjitaylor/agentation)** `★ 5.7k` · Lets you click page elements, add notes and copy feedback that points coding agents to the code.
+- **[agentation](https://github.com/benjitaylor/agentation)** `★ 5.8k` · Lets you click page elements, add notes and copy feedback that points coding agents to the code.
 - **[Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp)** `★ 1.4k` · MCP server that gives AI coding agents design inspiration from Awwwards.
 - **[Editable-Design](https://github.com/yejy53/Editable-Design)** `★ 1.3k` · Agent-driven creation of editable visual design artifacts.
 - **[inspo](https://github.com/Nutlope/inspo)** `★ 1.2k` · Real websites that coding agents can search over MCP to learn design from.
-- **[AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri)** `★ 517` · Local-first AI canvas for visual workflows, storyboards and image and video generation.
-- **[Loomic](https://github.com/fancyboi999/Loomic)** `★ 342` · Open-source AI canvas design agent with chat-driven image and video creation.
+- **[AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri)** `★ 518` · Local-first AI canvas for visual workflows, storyboards and image and video generation.
+- **[Loomic](https://github.com/fancyboi999/Loomic)** `★ 341` · Open-source AI canvas design agent with chat-driven image and video creation.
 
 ### Diagrams and illustrations
 
-- **[archify](https://github.com/tt-a1i/archify)** `★ 114.7k` · **Top pick.** Agent skill that turns an idea or codebase into an interactive diagram.
-- **[diagram-design](https://github.com/cathrynlavery/diagram-design)** `★ 84.4k` · Editorial diagram style for Claude Code, Codex and Cursor.
-- **[anatomy](https://github.com/wheresryan22/anatomy)** `★ 33.3k` · Agent skill for detailed, interactive isometric illustrations of machines and complex systems.
+- **[archify](https://github.com/tt-a1i/archify)** `★ 115.1k` · **Top pick.** Agent skill that turns an idea or codebase into an interactive diagram.
+- **[diagram-design](https://github.com/cathrynlavery/diagram-design)** `★ 84.6k` · Editorial diagram style for Claude Code, Codex and Cursor.
+- **[anatomy](https://github.com/wheresryan22/anatomy)** `★ 33.4k` · Agent skill for detailed, interactive isometric illustrations of machines and complex systems.
 - **[drawio-skill](https://github.com/Agents365-ai/drawio-skill)** `★ 11.5k` · Agent skill that builds editable draw.io architecture diagrams from code and API specs.
 - **[mcp-server-chart](https://github.com/antvis/mcp-server-chart)** `★ 4.5k` · MCP server and skills with 25+ AntV chart types for chart generation and data analysis.
 - **[chart-gpt](https://github.com/whoiskatrin/chart-gpt)** `★ 3.6k` · AI tool that builds charts from text input.
 - **[markdown-viewer/skills](https://github.com/markdown-viewer/skills)** `★ 3.4k` · Coding-agent skills for creating diagrams and visualizations directly in Markdown.
 - **[dimensional-drawing](https://github.com/enesozturk/dimensional-drawing)** `★ 2.6k` · Agent skill that generates Apple-style dimensional drawings of UI components.
-- **[mermaid-js-ai-agent](https://github.com/disler/mermaid-js-ai-agent)** `★ 179` · Generates Mermaid diagrams with GenAI so you can explain your work in seconds.
-- **[excalidraw-skill](https://github.com/robonuggets/excalidraw-skill)** `★ 89` · Claude Code skill for Excalidraw diagrams with 10 visual techniques and layout best practices.
+- **[mermaid-js-ai-agent](https://github.com/disler/mermaid-js-ai-agent)** `★ 180` · Generates Mermaid diagrams with GenAI so you can explain your work in seconds.
+- **[excalidraw-skill](https://github.com/robonuggets/excalidraw-skill)** `★ 88` · Claude Code skill for Excalidraw diagrams with 10 visual techniques and layout best practices.
 
 ### DESIGN.md and references
 
-- **[awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** `★ 147.3k` · Collects DESIGN.md files from brand design systems for coding agents to build UIs from.
+- **[awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** `★ 148k` · Collects DESIGN.md files from brand design systems for coding agents to build UIs from.
 - **[awesome-design-skills](https://github.com/bergside/awesome-design-skills)** `★ 4.2k` · List of 67 DESIGN.md and SKILL.md design skill files for agentic tools.
-- **[official-design-md](https://github.com/VoltAgent/official-design-md)** `★ 555` · Official DESIGN.md files published by companies, as first-party design systems for AI agents.
+- **[official-design-md](https://github.com/VoltAgent/official-design-md)** `★ 556` · Official DESIGN.md files published by companies, as first-party design systems for AI agents.
 - **[designmd-supply](https://github.com/context-dot-dev/designmd-supply)** `★ 339` · Supply of DESIGN.md files from around the world.
 - **[robonuggets-design-inspo](https://github.com/robonuggets/robonuggets-design-inspo)** `★ 26` · Collection of good designs worth keeping, each with a live HTML sample, under CC BY 4.0.
 
@@ -623,7 +623,7 @@ Decks, docs and pages an agent can ship.
 
 ### Slides and decks
 
-- **[ppt-master](https://github.com/hugohe3/ppt-master)** `★ 87.3k` · **Top pick.** Generate slide decks with AI.
+- **[ppt-master](https://github.com/hugohe3/ppt-master)** `★ 87.5k` · **Top pick.** Generate slide decks with AI.
 - **[frontend-slides](https://github.com/zarazhangrui/frontend-slides)** `★ 35.2k` · **Top pick.** Creates web slide decks using a coding agent's frontend skills.
 - **[presenton](https://github.com/presenton/presenton)** `★ 12.5k` · **Top pick.** Open-source AI presentation generator and API, an alternative to Gamma and Canva.
 - **[open-slide](https://github.com/open-slide/open-slide)** `★ 10.6k` · React slide framework built for agents.
@@ -659,15 +659,15 @@ Words that sound like you.
 
 ### Humanizers and style
 
-- **[humanizer](https://github.com/blader/humanizer)** `★ 85.1k` · **Top pick.** Remove the tell-tale signs of AI writing.
+- **[humanizer](https://github.com/blader/humanizer)** `★ 85.4k` · **Top pick.** Remove the tell-tale signs of AI writing.
 - **[avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)** `★ 7.1k` · **Top pick.** Skill that audits and rewrites content to remove AI writing patterns.
 - **[stop-slop](https://github.com/hardikpandya/stop-slop)** `★ 19.9k` · Skill file that removes AI tells from prose.
-- **[no-ai-slop](https://github.com/petergyang/no-ai-slop)** `★ 14.4k` · Removes 20+ patterns of AI slop from any piece of writing.
-- **[academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer)** `★ 8.1k` · Strips AI-writing tells from papers and NSF or NIH grant proposals while keeping scholarly voice.
+- **[no-ai-slop](https://github.com/petergyang/no-ai-slop)** `★ 14.5k` · Removes 20+ patterns of AI slop from any piece of writing.
+- **[academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer)** `★ 8.2k` · Strips AI-writing tells from papers and NSF or NIH grant proposals while keeping scholarly voice.
 - **[sepia](https://github.com/Nanako0129/sepia)** `★ 4.2k` · Provides a skill that removes AI writing tells and repairs fiction narrative structure.
 - **[humanize-text](https://github.com/lynote-ai/humanize-text)** `★ 3.3k` · Open-source AI humanizer that rewrites AI-generated text into natural prose.
 - **[AI-Vibe-Writing-Skills](https://github.com/donghuixin/AI-Vibe-Writing-Skills)** `★ 506` · Skills for using AI to produce high-quality writing.
-- **[human-speak](https://github.com/nateherkai/human-speak)** `★ 217` · Removes recognizable AI writing patterns without flattening the writer's voice.
+- **[human-speak](https://github.com/nateherkai/human-speak)** `★ 219` · Removes recognizable AI writing patterns without flattening the writer's voice.
 - **[clear-writing](https://github.com/tt-a1i/clear-writing)** `★ 2` · Agent skills for clearer Chinese and English writing, explanations and task reports.
 
 ### Books, fiction and scripts
@@ -684,7 +684,7 @@ Words that sound like you.
 
 ## The Wellux awesome family
 
-Every list comes from the same 7,512 starred repos, sorted by the job they do. Each repo has exactly one home.
+Every list comes from the same 7,513 starred repos, sorted by the job they do. Each repo has exactly one home.
 
 | List | What is inside | Repos |
 |:---|:---|---:|
@@ -692,8 +692,8 @@ Every list comes from the same 7,512 starred repos, sorted by the job they do. E
 | **[awesome-coding-agents](https://github.com/Wellux/awesome-coding-agents)** | Claude Code, Codex, OpenCode, Pi and Herdr with setups, parallel sessions, loops, code context, usage and guides. | 544 |
 | **[awesome-agent-skills](https://github.com/Wellux/awesome-agent-skills)** | Skill libraries, SKILL.md tooling, subagents, rules files, prompts and system prompts. | 245 |
 | **[awesome-mcp-connectors](https://github.com/Wellux/awesome-mcp-connectors)** | MCP servers, gateways, connectors, agent CLIs, browser and computer use and web data that give agents hands. | 276 |
-| **[awesome-agent-memory](https://github.com/Wellux/awesome-agent-memory)** | Memory layers, RAG, vector search, document parsing, second brains and research agents, so agents stop forgetting. | 317 |
-| **[awesome-agent-engineering](https://github.com/Wellux/awesome-agent-engineering)** | Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them. | 430 |
+| **[awesome-agent-memory](https://github.com/Wellux/awesome-agent-memory)** | Memory layers, RAG, vector search, document parsing, second brains and research agents, so agents stop forgetting. | 315 |
+| **[awesome-agent-engineering](https://github.com/Wellux/awesome-agent-engineering)** | Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them. | 429 |
 | **[awesome-ai-models](https://github.com/Wellux/awesome-ai-models)** | Run, route, train and study AI models: local inference, gateways, open models, decision models, vision and robotics. | 633 |
 | **awesome-ai-creator-stack** (you are here) | Open-source AI tools and agent skills for creators: voice, video, motion, images, 3D, design, slides and writing. | 476 |
 | **[awesome-ai-at-work](https://github.com/Wellux/awesome-ai-at-work)** | AI agents, apps and skills for real work: research, finance, marketing, sales, office, data, careers and industries. | 240 |
@@ -708,7 +708,7 @@ Every list comes from the same 7,512 starred repos, sorted by the job they do. E
 4. Inside a section: top picks first, then by stars.
 5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
-Star counts as of 2026-12-28. 12 archived repos are left out.
+Star counts as of 2026-12-29. 12 archived repos are left out.
 
 ## Contribute
 
